@@ -9,8 +9,7 @@ builder.Services.AddControllers();
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
 
-builder.Services.AddSingleton<EmpleadoData>();
-builder.Services.AddSingleton<ProductoData>();
+builder.Services.AddSingleton<UsuarioData>();
 
 builder.Services.AddCors(options =>
 {
